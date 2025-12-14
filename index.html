@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>انبارگردانی</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://unpkg.com/html5-qrcode"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <style>
+    body { font-family: sans-serif; padding: 15px; background:#f5f5f5 }
+    input, button { width: 100%; padding: 10px; margin: 8px 0 }
+    .box { background:#fff; padding:15px; border-radius:8px }
+  </style>
+</head>
+<body>
+
+<h2>📦 انبارگردانی</h2>
+
+<div id="reader"></div>
+
+<div class="box">
+  <p>کد کالا: <span id="code"></span></p>
+  <p>نام کالا: <span id="name"></span></p>
+  <p>گروه کالا: <span id="group"></span></p>
+
+  <input type="number" id="qty" placeholder="تعداد شمارش">
+  <button onclick="save()">ثبت</button>
+  <button onclick="exportExcel()">خروجی اکسل</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
